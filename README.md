@@ -177,7 +177,7 @@ I also design Azure labs for my CompTIA cohorts — students provision **Windows
 | **[TradeProof](https://tradeproof.net)** | Contractor license verification SaaS — 3.6M+ records across all 50 states | FastAPI, PostgreSQL, Stripe, Docker, GCP |
 | **[Maison Saint Louis](https://maison-saint-louis.vercel.app)** | Haute couture e-commerce for Haitian-American fashion house | Next.js, Prisma, Neon, Stripe, next-intl |
 | **[edcadet.com](https://edcadet.com)** | Developer portfolio with Stripe booking & payment integration | Next.js 16, Tailwind, Resend, Stripe |
-| **Core Bastion** | Cross-platform security dashboard desktop app | Tauri 2.x, React, FastAPI, Rust |
+| **[Core Bastion](https://edcadet.com/projects/core-bastion)** | Windows system monitor for investigating CPU and memory use | Tauri 2.x, React, FastAPI, Rust |
 
 ---
 
@@ -197,7 +197,7 @@ I also design Azure labs for my CompTIA cohorts — students provision **Windows
 ### TradeProof
 | Repo | What it is |
 |------|-----------|
-| **[tradeproof-mcp-server](https://github.com/edcadet10/tradeproof-mcp-server)** | MCP server exposing contractor license & workers-comp data across all 50 states |
+| **[tradeproof-mcp-server](https://github.com/edcadet10/tradeproof-mcp-server)** | MCP server for contractor license and workers’ compensation lookups. My [MCP guide for business owners](https://edcadet.com/writing/what-is-mcp-explained-for-business) explains how an assistant uses it. |
 | **[tradeproof.net ↗](https://tradeproof.net)** | The live SaaS — contractor license & insurance verification |
 
 ### IT & security
